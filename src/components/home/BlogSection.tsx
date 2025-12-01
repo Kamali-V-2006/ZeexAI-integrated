@@ -18,7 +18,7 @@ const BlogSection: React.FC = () => {
 
       <div className="blog-grid">
         {[1,2,3,4,5,6].map((i) => (
-          <div className="blog-card" key={i}>
+          <div className="blog-card1" key={i}>
             <img src={blogImages[i - 1]} className="blog-img" />
             <span className="blog-meta">
               <span className="blog-date">

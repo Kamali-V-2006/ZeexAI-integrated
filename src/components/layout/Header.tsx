@@ -1,6 +1,7 @@
 import { NavLink } from "react-router-dom";
  // optional if you have header styles
 import logo from "../../assets/images/logo.png";
+import { Link } from "react-router-dom";
 const Header: React.FC = () => {
   return (
     <header className="main-header">
@@ -23,13 +24,13 @@ const Header: React.FC = () => {
           </li>
 
           <li className="nav-item">
-            <NavLink to="/about" data-text="About" className="nav-link slide-link">
+            <NavLink to="/About" data-text="About" className="nav-link slide-link">
               <span>About</span>
             </NavLink>
           </li>
 
           <li className="nav-item">
-            <NavLink to="/solutions" data-text="Solutions" className="nav-link slide-link">
+            <NavLink to="/Solution" data-text="Solutions" className="nav-link slide-link">
               <span>Solutions</span>
             </NavLink>
           </li>
@@ -41,19 +42,19 @@ const Header: React.FC = () => {
           </li>
 
           <li className="nav-item">
-            <NavLink to="/blogs" data-text="Blogs" className="nav-link slide-link">
+            <NavLink to="/Blogs" data-text="Blogs" className="nav-link slide-link">
               <span>Blogs</span>
             </NavLink>
           </li>
 
           <li className="nav-item">
-            <NavLink to="/contact" data-text="Contact" className="nav-link slide-link">
+            <NavLink to="/Contact" data-text="Contact" className="nav-link slide-link">
               <span>Contact</span>
             </NavLink>
           </li>
 
           <li className="nav-item">
-            <NavLink to="/career" data-text="Career" className="nav-link slide-link">
+            <NavLink to="/Career" data-text="Career" className="nav-link slide-link">
               <span>Careers</span>
             </NavLink>
           </li>
@@ -61,7 +62,10 @@ const Header: React.FC = () => {
 
         {/* RIGHT — BUTTON */}
         <div className="demo-btn">
+          <Link to="/contact">
           <button className="get-demo">Get Demo</button>
+          </Link>
+          
         </div>
 
       </div>

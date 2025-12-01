@@ -1,6 +1,7 @@
 import { useRef, useState} from "react";
 import logo from "../../assets/images/logo.png";
 import zeex_video from "../../assets/video/zeex_video.mp4";
+import { Link } from "react-router-dom";
 const Hero = () => {
     const videoRef = useRef<HTMLVideoElement>(null);
     const progressRef = useRef<HTMLInputElement>(null);
@@ -56,8 +57,8 @@ const Hero = () => {
                 </p>
 
                 <div className="hero-buttons">
-                    <button className="primary">Get a Demo</button>
-                    <button className="secondary">Explore Solutions</button>
+                    <Link to='/contact'><button className="primary">Get a Demo</button></Link>
+                    <Link to='/solution'><button className="secondary">Explore Solutions</button></Link>
                 </div>
             </div>
 

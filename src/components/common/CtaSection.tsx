@@ -15,12 +15,12 @@ const CtaSection: React.FC<CtaSectionProps> = ({
   buttonLink,
 }) => {
   return (
-    <section id="cta-box" className="cta-section">
-      <div className="cta-content">
-        <h2 className="cta-title">{title}</h2>
-        <p className="cta-description">{description}</p>
+    <section id="cta-box" className="cta-section2">
+      <div className="cta-content2">
+        <h2 className="cta-title2">{title}</h2>
+        <p className="cta-description2">{description}</p>
 
-        <a href={buttonLink} className="cta-button cta-link">
+        <a href={buttonLink} className="cta-button1 cta-link">
           {buttonText}
         </a>
       </div>

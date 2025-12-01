@@ -11,7 +11,7 @@ const services = [
     img: residential,
     title: "Residential Security",
     icon: faHouse,
-    desc: "Comprehensive AI-powered security systems designed specifically for homes and residential properties. Our service...",
+    desc: "Comprehensive AI-powered security systems designed specifically for homes and residential properties...",
   },
   {
     img: commercial,
@@ -23,7 +23,7 @@ const services = [
     img: public_safety,
     title: "Public Safety",
     icon: faLocationDot,
-    desc: "Advanced surveillance solutions for public spaces that enhance safety while respecting privacy. Our public safety...",
+    desc: "Advanced surveillance solutions for public spaces that enhance safety while respecting privacy. Our...",
   },
   {
     img: retail,
@@ -35,13 +35,13 @@ const services = [
     img: industry,
     title: "Industrial Security",
     icon: faIndustry,
-    desc: "Robust security solutions for industrial facilities and manufacturing plants. Our industrial security systems ensure...",
+    desc: "Robust security solutions for industrial facilities and manufacturing plants. Our industrial security systems...",
   },
   {
     img: traffic,
     title: "Traffic Management",
     icon: faTriangleExclamation,
-    desc: "Intelligent traffic monitoring and management systems for cities and highways. Our traffic solutions reduce...",
+    desc: "Intelligent traffic monitoring and management systems for cities and highways. Our traffic solutions...",
   },
 ];
 

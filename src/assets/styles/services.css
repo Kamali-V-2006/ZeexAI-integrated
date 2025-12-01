@@ -70,11 +70,11 @@
   transform: translateY(-6px);
 }
 .card-content {
-  padding: 20px; /* space inside the card body */
+  padding: 15px !important; /* space inside the card body */
 }
 
 .card-body p {
-  margin-bottom: 10px; /* spacing between text and link */
+  margin-bottom: 8px !important; /* spacing between text and link */
 }
 
 
