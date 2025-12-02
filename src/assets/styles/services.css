@@ -3,7 +3,7 @@
 /* =========================== */
 
 
-.custom-card {
+.custom-card5 {
   background: #001b33;
   border: 2px solid #8cd3ff;
   border-radius: 18px;
@@ -15,18 +15,18 @@
   box-shadow: 0 0 0 rgba(140, 211, 255, 0);
 }
 
-.custom-card:hover {
+.custom-card5:hover {
   transform: translateY(-7px);
   box-shadow: 0 0 25px rgba(140, 211, 255, 0.7);
 }
 
-.custom-card img {
+.custom-card5 img {
   width: 100%;
   height: 180px;
   object-fit: cover;
   transition: transform 0.5s ease;
 }
-.custom-card:hover img {
+.custom-card5:hover img {
   transform: scale(1.08);
 }
 
@@ -46,7 +46,7 @@
   font-weight: 700;
   transition: 0.3s;
 }
-.custom-card:hover .card-title-overlay {
+.custom-card5:hover .card-title-overlay {
   background: rgba(0, 140, 255, 0.7);
 }
 .card-title-overlay i {
@@ -54,27 +54,28 @@
   color: #8cd3ff;
   transition: 0.3s;
 }
-.custom-card:hover .card-title-overlay i {
+.custom-card5:hover .card-title-overlay i {
   color: #fff;
 }
 
-.card-body {
-  padding: 25px;
+.card-body5 {
+  padding: 10px;
   color: #fff;
   flex-grow: 1;
   transition: 0.4s ease;
   position: relative;
 }
 
-.custom-card:hover .card-body {
+.custom-card5:hover .card-body5 {
   transform: translateY(-6px);
 }
-.card-content {
+.card-content5 {
   padding: 15px !important; /* space inside the card body */
 }
 
-.card-body p {
+.card-body5 p {
   margin-bottom: 8px !important; /* spacing between text and link */
+  font-size: 15px !important;
 }
 
 
@@ -83,16 +84,16 @@
   font-weight: 700;
   transition: 0.3s ease;
 }
-.custom-card:hover .card-title {
+.custom-card5:hover .card-title {
   color: #69c0ff;
 }
 
-.read-link {
+.read-link5 {
   color: #5da8ff;
   font-weight: 600;
   text-decoration: none;
 }
-.read-link:hover {
+.read-link5:hover {
   color: #8cd3ff;
   letter-spacing: 1px;
   transition: 0.3s ease;

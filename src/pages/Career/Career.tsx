@@ -6,8 +6,10 @@ import BackgroundBubbles from '../../components/career/BackgroundBubbles';
 import  { roles } from '../../data/roles';
 import type { Role } from '../../data/roles';
 import { Sparkles } from 'lucide-react';
+import '../../assets/styles/career.css'
 
-export default function Careers() {
+
+export default function CareersPage() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedRole, setSelectedRole] = useState<Role | null>(null);
 
@@ -17,10 +19,10 @@ export default function Careers() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0b0f19] relative overflow-hidden">
+    <div className="page-container">
       <BackgroundBubbles />
 
-      <div className="fixed inset-0 overflow-hidden pointer-events-none">
+      <div className="background-blobs">
         <motion.div
           animate={{
             x: [0, 100, 0],
@@ -32,7 +34,7 @@ export default function Careers() {
             repeat: Infinity,
             ease: "easeInOut"
           }}
-          className="absolute -top-40 -left-40 w-96 h-96 bg-cyan-500/25 rounded-full blur-[120px]"
+          className="blob blob-1"
         />
         <motion.div
           animate={{
@@ -45,7 +47,7 @@ export default function Careers() {
             repeat: Infinity,
             ease: "easeInOut"
           }}
-          className="absolute top-1/3 -right-40 w-[500px] h-[500px] bg-blue-600/20 rounded-full blur-[120px]"
+          className="blob blob-2"
         />
         <motion.div
           animate={{
@@ -58,33 +60,33 @@ export default function Careers() {
             repeat: Infinity,
             ease: "easeInOut"
           }}
-          className="absolute bottom-0 left-1/3 w-96 h-96 bg-cyan-400/15 rounded-full blur-[100px]"
+          className="blob blob-3"
         />
       </div>
 
-      <div className="relative z-10">
+      <div className="page-content">
         <motion.section
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          className="container mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 text-center"
+          className="hero-section"
         >
           <motion.div
             initial={{ y: 50, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="max-w-4xl mx-auto"
+            className="hero-inner"
           >
             <motion.div
               initial={{ scale: 0 }}
               animate={{ scale: 1 }}
               transition={{ delay: 0.2, type: "spring" }}
-              className="inline-flex items-center gap-2 px-4 py-2 bg-cyan-500/10 border border-cyan-500/30 rounded-full mb-6"
+              className="hero-badge"
             >
-              <Sparkles className="w-4 h-4 text-cyan-400" />
-              <span className="text-cyan-300 text-sm font-medium">Join Our Team</span>
+              <Sparkles size={16} className="badge-icon" />
+              <span className="badge-text">Join Our Team</span>
             </motion.div>
 
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 bg-gradient-to-r from-white via-cyan-200 to-cyan-400 bg-clip-text text-transparent leading-tight">
+            <h1 className="hero-title">
               Open Roles at Zeex AI
             </h1>
 
@@ -92,7 +94,7 @@ export default function Careers() {
               initial={{ y: 30, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.3, duration: 0.8 }}
-              className="text-xl sm:text-2xl text-gray-300 max-w-2xl mx-auto leading-relaxed"
+              className="hero-subtitle"
             >
               Find your next opportunity and grow with us.
             </motion.p>
@@ -102,14 +104,12 @@ export default function Careers() {
             initial={{ y: 100, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.5, duration: 0.8 }}
-            className="mt-16 relative"
-          >
-            <div className="absolute inset-0 bg-gradient-to-t from-cyan-500/20 via-transparent to-transparent blur-3xl" />
-          </motion.div>
+            className="hero-glow"
+          />
         </motion.section>
 
-        <section className="container mx-auto px-4 sm:px-6 lg:px-8 pb-24">
-          <div className="hidden lg:grid lg:grid-cols-3 gap-6">
+        <section className="jobs-section">
+          <div className="jobs-grid-desktop">
             {roles.map((role, index) => (
               <JobCard
                 key={role.id}
@@ -120,7 +120,7 @@ export default function Careers() {
             ))}
           </div>
 
-          <div className="hidden md:grid lg:hidden md:grid-cols-2 gap-6">
+          <div className="jobs-grid-tablet">
             {roles.map((role, index) => (
               <JobCard
                 key={role.id}
@@ -131,18 +131,16 @@ export default function Careers() {
             ))}
           </div>
 
-          <div className="md:hidden overflow-x-auto pb-4 -mx-4 px-4">
-            <div className="flex gap-4 w-max">
-              {roles.map((role, index) => (
-                <div key={role.id} className="w-[85vw] max-w-sm">
-                  <JobCard
-                    role={role}
-                    index={index}
-                    onApply={handleApply}
-                  />
-                </div>
-              ))}
-            </div>
+          <div className="jobs-grid-mobile">
+            {roles.map((role, index) => (
+              <div key={role.id} className="job-card-mobile">
+                <JobCard
+                  role={role}
+                  index={index}
+                  onApply={handleApply}
+                />
+              </div>
+            ))}
           </div>
         </section>
 
@@ -151,14 +149,14 @@ export default function Careers() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="border-t border-cyan-500/30 py-12 bg-gradient-to-b from-transparent via-cyan-500/5 to-transparent"
+          className="page-footer"
         >
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <div className="footer-content">
             <motion.p
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ delay: 0.3 }}
-              className="text-gray-400 hover:text-cyan-300 transition-colors duration-300"
+              className="footer-text"
             >
               © 2024 Zeex AI. Building the future of artificial intelligence.
             </motion.p>

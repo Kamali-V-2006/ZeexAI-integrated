@@ -51,7 +51,7 @@ const ServicesCards = () => {
       <div className="row g-4">
         {services.map((service, index) => (
           <div className="col-12 col-md-6 col-lg-4" key={index}>
-            <div className="custom-card">
+            <div className="custom-card5">
               {/* Image Wrapper */}
               <div className="card-img-wrapper">
                 <img src={service.img} className="card-img-top" alt={service.title} />
@@ -62,10 +62,10 @@ const ServicesCards = () => {
                 </div>
               </div>
               {/* Body */}
-              <div className="card-body">
-                <div className="card-content">
+              <div className="card-body5">
+                <div className="card-content5">
                   <p>{service.desc}</p>
-                  <a href="#" className="read-link">Learn more →</a>
+                  <a href="#" className="read-link5">Learn more →</a>
                 </div>
               </div>
 
